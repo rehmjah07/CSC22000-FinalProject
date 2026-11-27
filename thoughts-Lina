@@ -1,1 +1,22 @@
+//in C++
+class Solution {
+public:
+    int countRatioSubarrays(vector<int>& nums, int a, int b) {
 
+    vector<int> hold; //create new vecctor to hold input
+    for (i = 0; i < hold; i++) {
+            hold.push_back(i);
+        }
+
+    //need to create subarrays, establish in a for loop ?
+    //lowkey need to go over subarrays again :/
+
+    //put in mergesort psuedocode here
+
+
+    
+    
+    
+        
+    }
+};
