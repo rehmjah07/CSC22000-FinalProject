@@ -12,6 +12,17 @@ public:
     //lowkey need to go over subarrays again :/
 
     //put in mergesort psuedocode here
+    //ratio in subarray = even/odd
+//subarray vaild if: odd nums > 0, AND x/y <= a/b  (inputs)
+
+        bool Valid = False;
+
+        if (odd nums > 0){ //checking if subarray is valid, need to next in for loop for subarray creation
+            if (x/y <= a/b){
+                Valid = True;
+            }
+            Valid = False;
+        }
 
 
     
