@@ -1,9 +1,6 @@
 //in C++
-class Solution {
-public:
-    int countRatioSubarrays(vector<int>& nums, int a, int b) {
 
-    vector<int> hold; //create new vecctor to hold input
+vector<int> hold; //create new vecctor to hold input
     for (i = 0; i < hold; i++) {
             hold.push_back(i);
         }
@@ -24,10 +21,27 @@ public:
             Valid = False;
         }
 
-
-    
-    
-    
-        
+//for [length of array]{ //subarray can hold 1 element - however many elements r in the og array, so we use og array size for the loop
+    [new_array].push_back(i);
+    [check if new_array is Valid] //function call IsValid(new_array);
+    if [new_array is Valid]{//if sub is valid, can turn Valid checker into function outside main ^?
+        count ++; //increases count of valid subarrays (what we return)
     }
-};
+}
+
+//^^^^could also be a fuction, so we can call w a changed array, recursively
+//CountSubarrays(hold); call w copied input array
+
+A_size = hold.length(); // takes in size of input array
+V_sub = 0//amount of Valid subarrays
+
+while (A_size != 0){//counting down from og length bc thats how many times we gonna "cut down" array
+    A_size -= 1;
+    V_sub += CountSubarray(hold); -> inside this func we call IsValid() to check if that subarray is valid, if yes adds to count [to keep track of Valid subarrays  
+}
+return V_sub
+
+
+
+
+    }
