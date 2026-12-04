@@ -40,6 +40,8 @@ while (A_size != 0){//counting down from og length bc thats how many times we go
     V_sub += CountSubarray(hold); -> inside this func we call IsValid() to check if that subarray is valid, if yes adds to count [to keep track of Valid subarrays  
 }
 return V_sub
+///////////////////////////////////////////////////////////////////////////////////////////////
+
 
 
 
