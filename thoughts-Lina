@@ -59,13 +59,18 @@ public:
         int odd = 0;
         vector<vector<int>> subs; //vector to hold all subarrays
         subs.push_back(nums);
+        int valid_subarrays = 0;
 
+        //this checks for even or odd
         for (i = 0; i < numSize; i++){
             if(nums[i] % 2 == 0){
                 even++;
             }
             else{
                 odd++;
+            }
+            if ((odd > 0) && ((even / odd) <= (a / b))) {
+                valid_subarrays++;
             }
         }
         //cout << even << "/" << odd;
