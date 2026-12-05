@@ -41,9 +41,43 @@ while (A_size != 0){//counting down from og length bc thats how many times we go
 }
 return V_sub
 ///////////////////////////////////////////////////////////////////////////////////////////////
+?????????????????????produces error for cout ?????????????????
+#include <vector>
+#include <list>
+#include <iostream>
+#include <cstring>
+using namespace std;
+class Solution {
+public:
+    //int createSubArrays(vector<vector<int>> addTo, int n){
 
+    //}
+    int countRatioSubarrays(vector<int>& nums, int a, int b) {
+        int i,j;
+        int numSize = nums.size();
+        int even = 0;
+        int odd = 0;
+        vector<vector<int>> subs; //vector to hold all subarrays
+        subs.push_back(nums);
 
+        for (i = 0; i < numSize; i++){
+            if(nums[i] % 2 == 0){
+                even++;
+            }
+            else{
+                odd++;
+            }
+        }
+        //cout << even << "/" << odd;
+        for (i = 0; i < numSize; i++){
+            vector<int> hold;
+            hold.push_back(nums[i]);
+            subs.push_back(hold);
+            cout << subs.back();
+            
+        }
+        //cout << str(subs);
 
-
-
+        return even;
     }
+};
