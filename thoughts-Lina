@@ -73,7 +73,7 @@ public:
             vector<int> hold;
             hold.push_back(nums[i]);
             subs.push_back(hold);
-            cout << subs.back();
+            cout << subs.back().back() << " ";
             
         }
         //cout << str(subs);
