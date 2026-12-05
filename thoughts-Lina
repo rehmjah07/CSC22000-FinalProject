@@ -83,6 +83,6 @@ public:
         }
         //cout << str(subs);
 
-        return even;
+        return valid_subarrays;
     }
 };
