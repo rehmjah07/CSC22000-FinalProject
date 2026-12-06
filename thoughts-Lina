@@ -55,7 +55,6 @@ public:
         int i;
         int even = 0;
         int odd = 0;
-        bool Valid = false;
 
         for (i = 0; i < check.size(); i++){
             if(check[i] % 2 == 0){
@@ -67,13 +66,11 @@ public:
         }
 
         if ((odd > 0) && ((even / odd) <= (a / b))) {
-            Valid = true;
+            return true;
         }
         else{
-            Valid = false;
+            return false;
         }
-
-        return Valid;
     }
 
     int countRatioSubarrays(vector<int>& nums, int a, int b) {
