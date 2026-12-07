@@ -72,13 +72,13 @@ public:
         subs.push_back(nums);
         int valid_subarrays = 0;
 
-        for (i = 0; i < numSize; i++){ //adds each seperate element as its own vector
-            vector<int> hold;
-            hold.push_back(nums[i]);
-            subs.push_back(hold);
-            //cout << subs.back().back() << " ";
-            hold.clear();   
-        }
+        //for (i = 0; i < numSize; i++){ //adds each seperate element as its own vector
+        //    vector<int> hold;
+        //    hold.push_back(nums[i]);
+        //    subs.push_back(hold);
+        //    //cout << subs.back().back() << " ";
+        //    hold.clear();   
+        //}
         createSubArrays(subs, 0, numSize - 1);
         //createSubArrays(subs, 1, numSize - 1);
         //createSubArrays(subs, 0, numSize - 2);
