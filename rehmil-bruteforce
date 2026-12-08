@@ -1,0 +1,18 @@
+class Solution{
+public:
+  bool isPrime(int n) {
+    if (n < 2)
+        return false;
+
+    // A composite number must have at least one factor that is
+    // less than or equal to its square root. This is why we stop
+    // once i * i > n.
+    for (int i = 2; i * i <= n; i++) {
+        if (n % i == 0)
+            return false;
+    }
+
+    return true;
+  }
+  
+}
