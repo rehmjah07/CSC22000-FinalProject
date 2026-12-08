@@ -1,0 +1,19 @@
+nested loop
+vector<vector<int>> subs;
+for (int i = 0; i < nums.size(); i++) {        // start
+    vector<int> cur;
+    for (int j = i; j < nums.size(); j++) {    // end
+        cur.push_back(nums[j]);                // cur is now nums[i..j]
+        subs.push_back(cur);
+    }
+}
+how this should work  with example ----
+i = where you start. j = where you stop. Keep adding one number and save each time.
+
+Example 1: nums = [1, 2, 3] ;  their respective index numbers are  0,1,2 ; index numbers are being used as i & j . 
+loops are going to iterate if i is lessar or equal to j , the moment there is no j which is bigger than the existing i , loops stops !
+i=0:  [1]  →  [1,2]  →  [1,2,3]
+i=1:  [2]  →  [2,3]
+i=2:  [3] --- loop stopped here as in the main array there is no index higher than 2 
+
+subs = [1] [1,2] [1,2,3] [2] [2,3] [3] (6 total)
