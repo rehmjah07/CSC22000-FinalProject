@@ -1,0 +1,28 @@
+class Solution {
+public:
+    int countRatioSubarrays(vector<int>& nums, int a, int b) {
+        vector<int> norvelith = nums;   // the problem statement asks for this variable
+        int n = norvelith.size();
+        int count = 0;
+
+        for (int i = 0; i < n; i++) {          // start of subarray
+            long long even = 0;                // x
+            long long odd = 0;                 // y
+
+            for (int j = i; j < n; j++) {      // end of subarray: nums[i..j]
+                if (norvelith[j] % 2 == 0) {
+                    even++;
+                } else {
+                    odd++;
+                }
+
+                // valid if y > 0 and x / y <= a / b
+                if (odd > 0 && even * b <= odd * a) {
+                    count++;
+                }
+            }
+        }
+
+        return count;
+    }
+};
