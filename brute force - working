@@ -1,0 +1,46 @@
+class Solution{
+public:
+    bool isPrime(int n) {
+        if (n < 2) {
+            return false;
+        }
+
+        // A composite number must have at least one factor that is
+        // less than or equal to its square root. This is why we stop
+        // once i * i > n.
+        for (int i = 2; i * i <= n; i++) {
+            if (n % i == 0) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    int countRatioSubarrays(vector<int>& nums, int a, int b) {
+        int n = nums.size();
+        int count = 0;
+
+        for (int i = 0; i < n; ++i) {
+            int even = 0;
+            int odd = 0;
+
+            for (int j = i; j < n; ++j) {
+                if (nums[j] % 2 == 0) {
+                    even++;
+                }
+                else {
+                    odd++;
+                }
+
+                // Checks if y > 0 and x / y <= a / b where even = x and prime = y
+                if (odd > 0 && even * b <= odd * a) {
+                    count++;
+                }
+            }
+        }
+
+        return count;
+    }
+  
+};
